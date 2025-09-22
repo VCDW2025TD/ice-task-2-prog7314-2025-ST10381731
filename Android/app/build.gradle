@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.altaaf.memeice"
+    namespace = "com.emili.memeice"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.altaaf.memeice"
+        applicationId = "com.emili.memeice"
         minSdk = 23
         targetSdk = 35
         versionCode = 1

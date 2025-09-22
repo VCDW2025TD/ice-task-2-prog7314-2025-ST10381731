@@ -1,6 +1,6 @@
-package com.altaaf.memeice.api
+package com.emili.memeice.api
 
-import com.altaaf.memeice.model.MemeListResponse
+import com.emili.memeice.model.MemeListResponse
 import retrofit2.http.GET
 import retrofit2.http.Query
 

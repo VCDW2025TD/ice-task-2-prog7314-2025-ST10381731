@@ -1,13 +1,13 @@
-package com.altaaf.memeice
+package com.emili.memeice
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.altaaf.memeice.api.ApiClient
-import com.altaaf.memeice.api.MemeService
-import com.altaaf.memeice.model.Meme
-import com.altaaf.memeice.ui.MemeAdapter
+import com.emili.memeice.api.ApiClient
+import com.emili.memeice.api.MemeService
+import com.emili.memeice.model.Meme
+import com.emili.memeice.ui.MemeAdapter
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

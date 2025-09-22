@@ -1,4 +1,4 @@
-package com.altaaf.memeice
+package com.emili.memeice
 
 import android.content.Context
 import androidx.biometric.BiometricManager

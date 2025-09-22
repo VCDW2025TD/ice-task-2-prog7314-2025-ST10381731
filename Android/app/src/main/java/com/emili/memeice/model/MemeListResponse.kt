@@ -1,4 +1,4 @@
-package com.altaaf.memeice.model
+package com.emili.memeice.model
 
 data class MemeListResponse(
     val items: List<Meme>,

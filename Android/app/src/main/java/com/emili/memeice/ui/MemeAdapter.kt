@@ -1,4 +1,4 @@
-package com.altaaf.memeice.ui
+package com.emili.memeice.ui
 
 import android.view.LayoutInflater
 import android.view.View
@@ -8,8 +8,8 @@ import android.widget.TextView
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.altaaf.memeice.R
-import com.altaaf.memeice.model.Meme
+import com.emili.memeice.R
+import com.emili.memeice.model.Meme
 import com.bumptech.glide.Glide
 
 class MemeAdapter : ListAdapter<Meme, MemeAdapter.VH>(DIFF) {

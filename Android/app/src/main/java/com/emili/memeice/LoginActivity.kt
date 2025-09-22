@@ -1,4 +1,4 @@
-package com.altaaf.memeice
+package com.emili.memeice
 
 import android.content.Intent
 import android.os.Bundle

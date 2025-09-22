@@ -1,4 +1,4 @@
-package com.altaaf.memeice.model
+package com.emili.memeice.model
 
 data class Meme(
     val _id: String,
